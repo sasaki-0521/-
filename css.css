@@ -1,0 +1,22 @@
+body{
+    background-color: antiquewhite;
+    overflow-x: hidden; /* 横スクロールを禁止 */
+  margin: 25px;          /* bodyの余白を消す */
+  padding: 0;
+}
+
+.image{
+  display: flex;        /* 横並びにする */
+  gap: 7px;            /* 画像の間隔を指定 */
+  align-items: center;  /* 縦位置を中央に揃える */
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.image2{
+  display: flex;        /* 横並びにする */
+  gap: 7px;            /* 画像の間隔を指定 */
+  align-items: center;  /* 縦位置を中央に揃える */
+  flex-wrap: wrap;
+  width: 100%;
+}
